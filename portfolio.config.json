@@ -1,0 +1,58 @@
+{
+  "name": "Sudipta Koushik Sarmah",
+  "headline": "AI Fullstack Developer · Founding Engineer",
+  "intro": "I build AI platforms end to end: agent orchestration, voice and messaging agents, event-driven AWS backends, and the governance tooling that keeps AI-assisted teams honest. Founding engineer at Triaxis Ventures.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/axxess-triaxis"
+    },
+    {
+      "label": "Triaxis Ventures",
+      "url": "https://investor.triaxisventures.com"
+    },
+    {
+      "label": "CodersRank · Top 1%",
+      "url": "https://profile.codersrank.io/user/axxess-triaxis/"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Python",
+    "Next.js",
+    "React",
+    "Supabase / PostgreSQL",
+    "T-SQL",
+    "AWS (Lambda, EventBridge, Bedrock, CDK)",
+    "FastAPI",
+    "PyTorch",
+    "C# / .NET",
+    "Go",
+    "Rust",
+    "Terraform"
+  ],
+  "featured": [
+    "AXXESSTRIAXIS",
+    "callismatic",
+    "port4lleo",
+    "asura",
+    "RepoWatch",
+    "geoint-x",
+    "pulsemesh",
+    "STILL"
+  ],
+  "hackathons": [
+    "Omnidamus",
+    "CopperNick-Vision",
+    "Picketty",
+    "GALL-e-LEO",
+    "RepoWatch"
+  ],
+  "hidden": [
+    "axxess-triaxis",
+    "codespaces-react"
+  ],
+  "descriptions": {
+    "AXXESSTRIAXIS": "Governed AI orchestration platform for regulated industries: multi-tenant RAG, human-in-the-loop workflows and compliance controls. Next.js, Supabase, TypeScript."
+  }
+}
