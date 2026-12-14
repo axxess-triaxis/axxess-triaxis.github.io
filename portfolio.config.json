@@ -1,7 +1,14 @@
 {
   "name": "Sudipta Koushik Sarmah",
   "headline": "AI Fullstack Developer · Founding Engineer",
-  "intro": "I build AI platforms end to end: agent orchestration, voice and messaging agents, event-driven AWS backends, and the governance tooling that keeps AI-assisted teams honest. Founding engineer at Triaxis Ventures.",
+  "roles": [
+    "AI agents that pick up the phone.",
+    "governed AI platforms.",
+    "event-driven AWS backends.",
+    "small language models from scratch.",
+    "governance tooling for AI teams."
+  ],
+  "intro": "End to end, from agent orchestration and voice and messaging agents to event-driven AWS backends and the governance tooling that keeps AI-assisted teams honest. Founding engineer at Triaxis Ventures.",
   "links": [
     {
       "label": "GitHub",
