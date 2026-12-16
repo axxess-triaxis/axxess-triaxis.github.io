@@ -155,6 +155,15 @@
   .trophy { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-size: 22px;
     background: linear-gradient(135deg, rgba(255,181,71,.22), rgba(255,95,126,.18)); border: 1px solid rgba(255,181,71,.3); }
 
+  /* Badges */
+  .badges { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; }
+  .badges .card { padding: 24px; gap: 12px; }
+  .badges .card h3 { font-size: 18px; line-height: 1.25; }
+  .badges .meta { margin-top: auto; gap: 2px 14px; color: var(--muted); }
+  .medal { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 21px;
+    background: linear-gradient(135deg, rgba(255,95,126,.22), rgba(176,107,255,.22)); border: 1px solid rgba(176,107,255,.35); }
+  .verify { color: #3ef08a; }
+
   /* Stack marquee */
   .marquee { position: relative; overflow: hidden; padding: 6px 0; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
   .track { display: flex; gap: 12px; width: max-content; animation: scroll 40s linear infinite; }
@@ -207,6 +216,12 @@
     .logo span { font-size: 15px; white-space: nowrap; }
     .row { grid-template-columns: 1fr; gap: 6px; }
   }
+  @media (max-width: 480px) {
+    nav.top .bar { gap: 10px; padding: 8px 8px 8px 14px; }
+    .logo { gap: 8px; min-width: 0; }
+    .logo span { font-size: 14px; overflow: hidden; text-overflow: ellipsis; }
+    nav.top .btn { padding: 8px 12px; font-size: 13.5px; flex-shrink: 0; }
+  }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .reveal { opacity: 1; transform: none; }
@@ -220,7 +235,7 @@
   <div class="bar">
     <a class="logo" href="#"><i></i><span id="logo-name">SKS</span></a>
     <div class="navlinks">
-      <a href="#work">Work</a><a href="#hackathons">Hackathons</a><a href="#stack">Stack</a><a href="#repos">Repositories</a>
+      <a href="#work">Work</a><a href="#hackathons">Hackathons</a><a href="#badges">Badges</a><a href="#stack">Stack</a><a href="#repos">Repositories</a>
     </div>
     <a class="btn" id="nav-gh" target="_blank" rel="noopener">
       <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -265,9 +280,17 @@
     <div class="hack" id="hack"></div>
   </section>
 
+  <section id="badges">
+    <div class="sec-head reveal">
+      <div><div class="kicker">03 / Credentials</div><h2>Always learning</h2></div>
+      <p>Course completion badges from Claude Academy, Anthropic's learning platform. More in progress.</p>
+    </div>
+    <div class="badges" id="badge-list"></div>
+  </section>
+
   <section id="stack">
     <div class="sec-head reveal">
-      <div><div class="kicker">03 / Stack</div><h2>Tools of the trade</h2></div>
+      <div><div class="kicker">04 / Stack</div><h2>Tools of the trade</h2></div>
     </div>
     <div class="marquee reveal"><div class="track" id="m1"></div></div>
     <div class="marquee rev reveal" style="margin-top:12px"><div class="track" id="m2"></div></div>
@@ -275,14 +298,14 @@
 
   <section id="repos">
     <div class="sec-head reveal">
-      <div><div class="kicker">04 / Everything</div><h2>All repositories</h2></div>
+      <div><div class="kicker">05 / Everything</div><h2>All repositories</h2></div>
       <div class="filters" id="filters"></div>
     </div>
     <div class="rows reveal" id="all"></div>
   </section>
 
   <div class="outro reveal">
-    <div class="kicker">05 / Let's talk</div>
+    <div class="kicker">06 / Let's talk</div>
     <h2>Have something <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">worth building?</span></h2>
     <p>I'm open to founding-engineer roles, AI platform work and interesting collaborations.</p>
     <div class="cta" id="cta2"></div>
@@ -339,6 +362,14 @@ function hackCard(r) {
     el("h3", {}, r.name, el("span", { class: "arrow" }, "↗")),
     el("p", {}, r.description),
     el("div", { class: "meta" }, lang(r.language), el("span", {}, ago(r.pushed_at))));
+}
+
+function badgeCard(b) {
+  const kids = [el("div", { class: "medal", "aria-hidden": "true" }, b.icon || "🎓"), el("h3", {}, b.name),
+    el("div", { class: "meta" }, el("span", {}, b.issuer), el("span", {}, b.date), b.url ? el("span", { class: "verify" }, "View badge ↗") : null)];
+  const n = b.url ? ext(b.url, ...kids) : el("div", {}, ...kids);
+  n.className = "card";
+  return n;
 }
 
 function row(r) {
@@ -405,6 +436,9 @@ Promise.all([fetch("data.json").then(r => r.json()), fetch("portfolio.config.jso
     if (gap && fc.length > 1) fc[fc.length - 1].style.gridColumn = `span ${1 + gap}`;
     document.getElementById("hack").append(...cfg.hackathons.filter(n => byName[n] && !cfg.featured.includes(n)).map(n => hackCard(byName[n])));
 
+    if (cfg.badges?.length) document.getElementById("badge-list").append(...cfg.badges.map(badgeCard));
+    else document.getElementById("badges").remove();
+
     const half = Math.ceil(cfg.skills.length / 2);
     const fill = (id, list) => { const t = document.getElementById(id); const pills = list.map(s => el("span", { class: "pill" }, el("i"), s)); t.append(...pills, ...pills.map(p => p.cloneNode(true))); };
     fill("m1", cfg.skills.slice(0, half)); fill("m2", cfg.skills.slice(half));
@@ -430,7 +464,7 @@ Promise.all([fetch("data.json").then(r => r.json()), fetch("portfolio.config.jso
     });
 
     // Reveal on scroll + stat count-up
-    for (const [i, c] of [...document.querySelectorAll(".bento .card, .hack .card")].entries()) { c.classList.add("reveal"); c.style.transitionDelay = `${(i % 3) * 80}ms`; }
+    for (const [i, c] of [...document.querySelectorAll(".bento .card, .hack .card, .badges .card")].entries()) { c.classList.add("reveal"); c.style.transitionDelay = `${(i % 3) * 80}ms`; }
     const io = new IntersectionObserver(es => es.forEach(e => {
       if (!e.isIntersecting) return;
       e.target.classList.add("in"); io.unobserve(e.target);
