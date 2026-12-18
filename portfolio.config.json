@@ -76,6 +76,19 @@
   },
   "badges": [
     {
+      "name": "AWS AI & ML Scholarship",
+      "issuer": "AWS",
+      "date": "2026",
+      "icon": "🏅"
+    },
+    {
+      "name": "Introduction to LangChain - Python",
+      "issuer": "LangChain Academy",
+      "date": "Dec 2026",
+      "icon": "🦜",
+      "url": "https://academy.langchain.com/certificates/t5w6fhe9oq"
+    },
+    {
       "name": "AI capabilities and limitations",
       "issuer": "Claude Academy",
       "date": "16 Dec 2026",
