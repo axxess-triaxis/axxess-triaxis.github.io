@@ -11,6 +11,71 @@
   },
   "repos": [
     {
+      "name": "port4lleo",
+      "description": "Open-source GitHub builder portfolio: apps shipped, PRs, tests, hackathons, integrations, and a transparent Builder Score.",
+      "url": "https://github.com/axxess-triaxis/port4lleo",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "developer-portfolio",
+        "developer-tools",
+        "github",
+        "hackathons",
+        "nextjs",
+        "open-source",
+        "portfolio",
+        "supabase",
+        "typescript"
+      ],
+      "pushed_at": "2026-12-20T19:24:00Z",
+      "created_at": "2026-09-27T15:59:46Z"
+    },
+    {
+      "name": "STILL",
+      "description": "STILL: the Triaxis Ventures event bus (Amazon EventBridge) that connects AXXESS TRIaxis, Callismatic and Omnidamus into one stack",
+      "url": "https://github.com/axxess-triaxis/STILL",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "amazon-eventbridge",
+        "aws",
+        "event-driven-architecture",
+        "integration",
+        "python",
+        "serverless"
+      ],
+      "pushed_at": "2026-12-20T19:18:56Z",
+      "created_at": "2026-10-29T12:22:58Z"
+    },
+    {
+      "name": "Omnidamus",
+      "description": "Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon",
+      "url": "https://github.com/axxess-triaxis/Omnidamus",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "aws",
+        "chatbot",
+        "conversational-ai",
+        "hackathon",
+        "omnichannel",
+        "python"
+      ],
+      "pushed_at": "2026-12-20T19:10:47Z",
+      "created_at": "2026-09-16T13:53:10Z"
+    },
+    {
       "name": "AXXESSTRIAXIS",
       "description": "Repository AXXESS TRIaaxis by Triaxis Ventures",
       "url": "https://github.com/axxess-triaxis/AXXESSTRIAXIS",
@@ -113,51 +178,6 @@
       ],
       "pushed_at": "2026-12-17T17:32:39Z",
       "created_at": "2026-09-13T04:48:14Z"
-    },
-    {
-      "name": "Omnidamus",
-      "description": "Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon",
-      "url": "https://github.com/axxess-triaxis/Omnidamus",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "aws",
-        "chatbot",
-        "conversational-ai",
-        "hackathon",
-        "omnichannel",
-        "python"
-      ],
-      "pushed_at": "2026-12-17T17:08:30Z",
-      "created_at": "2026-09-16T13:53:10Z"
-    },
-    {
-      "name": "port4lleo",
-      "description": "Open-source GitHub builder portfolio: apps shipped, PRs, tests, hackathons, integrations, and a transparent Builder Score.",
-      "url": "https://github.com/axxess-triaxis/port4lleo",
-      "homepage": "",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "developer-portfolio",
-        "developer-tools",
-        "github",
-        "hackathons",
-        "nextjs",
-        "open-source",
-        "portfolio",
-        "supabase",
-        "typescript"
-      ],
-      "pushed_at": "2026-12-16T10:15:29Z",
-      "created_at": "2026-09-27T15:59:46Z"
     },
     {
       "name": "repowatch-app",
@@ -298,26 +318,6 @@
       ],
       "pushed_at": "2026-12-16T08:30:05Z",
       "created_at": "2026-11-27T07:21:53Z"
-    },
-    {
-      "name": "STILL",
-      "description": "STILL: the Triaxis Ventures event bus (Amazon EventBridge) that connects AXXESS TRIaxis, Callismatic and Omnidamus into one stack",
-      "url": "https://github.com/axxess-triaxis/STILL",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "amazon-eventbridge",
-        "aws",
-        "event-driven-architecture",
-        "integration",
-        "python",
-        "serverless"
-      ],
-      "pushed_at": "2026-12-16T08:29:54Z",
-      "created_at": "2026-10-29T12:22:58Z"
     },
     {
       "name": "axxess-workflows",
