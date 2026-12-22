@@ -7,74 +7,9 @@
     "blog": "https://axxess-triaxis.github.io",
     "location": "India",
     "followers": 1,
-    "public_repos": 28
+    "public_repos": 29
   },
   "repos": [
-    {
-      "name": "port4lleo",
-      "description": "Open-source GitHub builder portfolio: apps shipped, PRs, tests, hackathons, integrations, and a transparent Builder Score.",
-      "url": "https://github.com/axxess-triaxis/port4lleo",
-      "homepage": "",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "developer-portfolio",
-        "developer-tools",
-        "github",
-        "hackathons",
-        "nextjs",
-        "open-source",
-        "portfolio",
-        "supabase",
-        "typescript"
-      ],
-      "pushed_at": "2026-12-20T19:24:00Z",
-      "created_at": "2026-09-27T15:59:46Z"
-    },
-    {
-      "name": "STILL",
-      "description": "STILL: the Triaxis Ventures event bus (Amazon EventBridge) that connects AXXESS TRIaxis, Callismatic and Omnidamus into one stack",
-      "url": "https://github.com/axxess-triaxis/STILL",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "amazon-eventbridge",
-        "aws",
-        "event-driven-architecture",
-        "integration",
-        "python",
-        "serverless"
-      ],
-      "pushed_at": "2026-12-20T19:18:56Z",
-      "created_at": "2026-10-29T12:22:58Z"
-    },
-    {
-      "name": "Omnidamus",
-      "description": "Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon",
-      "url": "https://github.com/axxess-triaxis/Omnidamus",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "aws",
-        "chatbot",
-        "conversational-ai",
-        "hackathon",
-        "omnichannel",
-        "python"
-      ],
-      "pushed_at": "2026-12-20T19:10:47Z",
-      "created_at": "2026-09-16T13:53:10Z"
-    },
     {
       "name": "AXXESSTRIAXIS",
       "description": "Repository AXXESS TRIaaxis by Triaxis Ventures",
@@ -104,53 +39,8 @@
         "vercel",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-19T19:23:03Z",
+      "pushed_at": "2026-12-21T21:34:13Z",
       "created_at": "2026-07-02T11:14:35Z"
-    },
-    {
-      "name": "pulsemesh",
-      "description": "A polyglot real-time incident operations platform built with Angular, .NET, Go, and Rust",
-      "url": "https://github.com/axxess-triaxis/pulsemesh",
-      "homepage": "",
-      "language": "C#",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "angular",
-        "distributed-systems",
-        "dotnet",
-        "event-driven-architecture",
-        "golang",
-        "incident-management",
-        "incident-response",
-        "postgresql",
-        "redpanda",
-        "rust"
-      ],
-      "pushed_at": "2026-12-18T17:58:31Z",
-      "created_at": "2026-11-28T02:32:51Z"
-    },
-    {
-      "name": "asura",
-      "description": "A small language model and test bench for empirically testing AI research claims",
-      "url": "https://github.com/axxess-triaxis/asura",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "topics": [
-        "evaluation",
-        "llm",
-        "machine-learning",
-        "python",
-        "pytorch",
-        "research",
-        "small-language-model"
-      ],
-      "pushed_at": "2026-12-18T11:00:48Z",
-      "created_at": "2026-11-27T09:05:19Z"
     },
     {
       "name": "callismatic",
@@ -176,8 +66,131 @@
         "voice-ai",
         "whatsapp"
       ],
-      "pushed_at": "2026-12-17T17:32:39Z",
+      "pushed_at": "2026-12-21T21:15:04Z",
       "created_at": "2026-09-13T04:48:14Z"
+    },
+    {
+      "name": "asura",
+      "description": "A small language model and test bench for empirically testing AI research claims",
+      "url": "https://github.com/axxess-triaxis/asura",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "evaluation",
+        "llm",
+        "machine-learning",
+        "python",
+        "pytorch",
+        "research",
+        "small-language-model"
+      ],
+      "pushed_at": "2026-12-21T20:57:06Z",
+      "created_at": "2026-11-27T09:05:19Z"
+    },
+    {
+      "name": "axxess-daily-skills",
+      "description": "Claude skills that look after GitHub repositories and a career plan, one run each per day",
+      "url": "https://github.com/axxess-triaxis/axxess-daily-skills",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [],
+      "pushed_at": "2026-12-21T15:32:45Z",
+      "created_at": "2026-12-21T14:56:04Z"
+    },
+    {
+      "name": "STILL",
+      "description": "STILL: the Triaxis Ventures event bus (Amazon EventBridge) that connects AXXESS TRIaxis, Callismatic and Omnidamus into one stack",
+      "url": "https://github.com/axxess-triaxis/STILL",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "amazon-eventbridge",
+        "aws",
+        "event-driven-architecture",
+        "integration",
+        "python",
+        "serverless"
+      ],
+      "pushed_at": "2026-12-21T15:28:04Z",
+      "created_at": "2026-10-29T12:22:58Z"
+    },
+    {
+      "name": "port4lleo",
+      "description": "Open-source GitHub builder portfolio: apps shipped, PRs, tests, hackathons, integrations, and a transparent Builder Score.",
+      "url": "https://github.com/axxess-triaxis/port4lleo",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "developer-portfolio",
+        "developer-tools",
+        "github",
+        "hackathons",
+        "nextjs",
+        "open-source",
+        "portfolio",
+        "supabase",
+        "typescript"
+      ],
+      "pushed_at": "2026-12-21T14:57:49Z",
+      "created_at": "2026-09-27T15:59:46Z"
+    },
+    {
+      "name": "Omnidamus",
+      "description": "Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon",
+      "url": "https://github.com/axxess-triaxis/Omnidamus",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "aws",
+        "chatbot",
+        "conversational-ai",
+        "hackathon",
+        "omnichannel",
+        "python"
+      ],
+      "pushed_at": "2026-12-20T19:10:47Z",
+      "created_at": "2026-09-16T13:53:10Z"
+    },
+    {
+      "name": "pulsemesh",
+      "description": "A polyglot real-time incident operations platform built with Angular, .NET, Go, and Rust",
+      "url": "https://github.com/axxess-triaxis/pulsemesh",
+      "homepage": "",
+      "language": "C#",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "topics": [
+        "angular",
+        "distributed-systems",
+        "dotnet",
+        "event-driven-architecture",
+        "golang",
+        "incident-management",
+        "incident-response",
+        "postgresql",
+        "redpanda",
+        "rust"
+      ],
+      "pushed_at": "2026-12-18T17:58:31Z",
+      "created_at": "2026-11-28T02:32:51Z"
     },
     {
       "name": "repowatch-app",
